@@ -1,6 +1,7 @@
 {
   "name": "tanstack-start-rsc-modal-sample",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "imports": {
     "#/*": "./src/*"
